@@ -77,6 +77,10 @@
         {
           "version": "1.8.5.2",
           "update_link": "https://github.com/sunlei/firefox-extensions-releases/releases/download/obsidian-clipper-v1.8.5.2/obsidian-clipper-1.8.5.2.xpi"
+        },
+        {
+          "version": "1.8.6",
+          "update_link": "https://github.com/sunlei/firefox-extensions-releases/releases/download/obsidian-clipper-v1.8.6/obsidian-clipper-1.8.6.xpi"
         }
       ]
     }
