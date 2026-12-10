@@ -37,6 +37,10 @@
         {
           "version": "2026.11.20.4709",
           "update_link": "https://github.com/sunlei/firefox-extensions-releases/releases/download/tabalanche-v2026.11.20.4709/tabalanche-2026.11.20.4709.xpi"
+        },
+        {
+          "version": "2026.12.10.92240",
+          "update_link": "https://github.com/sunlei/firefox-extensions-releases/releases/download/tabalanche-v2026.12.10.92240/tabalanche-2026.12.10.92240.xpi"
         }
       ]
     }
